@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\caption{Сравнение методов нормализации производительности}
+\label{tab:normalization_results}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Метод} & \textbf{MAE} & \textbf{RMSE} & \textbf{MAPE, \%} & \textbf{Pearson} & \textbf{Spearman} \\
+\midrule
+Raw & 4583.6739 & 5478.3575 & 98.39 & 0.8948 & 0.9591 \\
+Min-Max & 0.1704 & 0.2045 & 61.32 & 0.8948 & 0.9591 \\
+Z-score & 0.3364 & 0.4485 & 549.79 & 0.8948 & 0.9591 \\
+Robust & 0.4922 & 0.7951 & 85.37 & 0.8948 & 0.9591 \\
+Rank & 0.0643 & 0.0823 & 20.94 & 0.9591 & 0.9591 \\
+Log & 0.0340 & 0.0470 & 4.20 & 0.9207 & 0.9591 \\
+Reference & 0.3589 & 0.5702 & 49.68 & 0.8948 & 0.9591 \\
+\bottomrule
+\end{tabular}
+\end{table}
